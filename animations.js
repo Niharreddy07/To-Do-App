@@ -1,0 +1,1 @@
+// simple placeholder (already smooth via CSS)
