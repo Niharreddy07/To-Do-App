@@ -9,8 +9,17 @@
 <div class="app">
   <h2>📝 To-Do App</h2>
 
+  <input type="text" id="searchInput" placeholder="Search tasks...">
+
   <div class="input-box">
     <input type="text" id="taskInput" placeholder="Enter task...">
+
+    <select id="priority">
+      <option value="low">🟢 Low</option>
+      <option value="medium">🟡 Medium</option>
+      <option value="high">🔴 High</option>
+    </select>
+
     <button onclick="handleAdd()">Add</button>
   </div>
 
@@ -21,6 +30,8 @@
   </div>
 
   <button class="theme-btn" onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+  <p id="taskCount"></p>
 
   <ul id="taskList"></ul>
 </div>

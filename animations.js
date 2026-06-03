@@ -1,1 +1,1 @@
-// simple placeholder (already smooth via CSS)
+// Reserved for future animations

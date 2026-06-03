@@ -22,22 +22,40 @@ h2 {
   text-align: center;
 }
 
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+}
+
 .input-box {
   display: flex;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
+}
+
+input, select {
+  padding: 10px;
+  border: none;
 }
 
 input {
   flex: 1;
-  padding: 12px;
-  border: none;
+  border-radius: 10px 0 0 10px;
   background: #2a2a2a;
   color: white;
-  border-radius: 10px 0 0 10px;
+}
+
+select {
+  background: #333;
+  color: white;
 }
 
 button {
-  padding: 12px;
+  padding: 10px;
   border: none;
   background: linear-gradient(145deg,#ff9500,#ffb84d);
   color: white;
@@ -52,7 +70,6 @@ button:active {
 .controls {
   display: flex;
   gap: 5px;
-  margin-bottom: 10px;
 }
 
 .controls button {
@@ -63,7 +80,7 @@ button:active {
 
 .theme-btn {
   width: 100%;
-  margin-bottom: 10px;
+  margin: 10px 0;
   border-radius: 10px;
 }
 
@@ -74,11 +91,6 @@ li {
   border-radius: 12px;
   display: flex;
   justify-content: space-between;
-  transition: 0.2s;
-}
-
-li:hover {
-  transform: translateY(-2px);
 }
 
 .completed {
@@ -86,9 +98,13 @@ li:hover {
   opacity: 0.6;
 }
 
-li button {
-  background: crimson;
-  border-radius: 50%;
+.high { border-left: 5px solid red; }
+.medium { border-left: 5px solid orange; }
+.low { border-left: 5px solid green; }
+
+.empty {
+  text-align: center;
+  opacity: 0.6;
 }
 
 .light {
